@@ -11,6 +11,11 @@ return [
     'title' => E::ts('Brand Fonts'),
     'is_help' => TRUE,
     'help' => ["id" => "custommosaico_brand_fonts_select", "file" => "CRM/Custommosaico/Form/Settings"],
+    // CiviCRM 6.20+ settings pages show a setting's help from help_text; 'help' above is read by 6.4.
+    'help_text' => [
+      E::ts('Specify your organisation\'s brand fonts. They will appear as options in the font selection box on the Mosaico compose mailing screen.'),
+      E::ts('You should add each brand font separately as options, only the name of the font is required in the Label and Value field i.e. Lato or Montserrat, and it is case-sensitive.'),
+    ],
     'html_attributes' => [
       'class' => 'crm-select2 huge',
       'data-option-edit-path' => 'civicrm/admin/options/custommosaico_brand_fonts',
@@ -29,6 +34,11 @@ return [
     'title' => E::ts('Brand Colours'),
     'is_help' => TRUE,
     'help' => ["id" => "custommosaico_brand_colors_select", "file" => "CRM/Custommosaico/Form/Settings"],
+    // CiviCRM 6.20+ settings pages show a setting's help from help_text; 'help' above is read by 6.4.
+    'help_text' => [
+      E::ts('Specify your organisation\'s brand colours to make selecting these brand colours easier for users. They will appear as options in the colour picker on the Mosaico compose mailing screen.'),
+      E::ts('You should add each brand colour separately as options in the following Hex format i.e. #000000 or #ffffff with no trailing characters or spaces but including the #.'),
+    ],
     'html_attributes' => [
       'class' => 'crm-select2 huge',
       'data-option-edit-path' => 'civicrm/admin/options/custommosaico_brand_colors',
