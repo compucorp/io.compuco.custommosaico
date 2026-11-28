@@ -64,6 +64,10 @@ return [
     'default' => TRUE,
     'html_type' => 'checkbox',
     'is_domain' => 1,
+    // Core applies a setting's default only to settings that declare is_contact (SettingsManager::getDefaults
+    // filters on is_contact = 0); without it this setting reads NULL when unset, and CiviCRM 6.20's toggle,
+    // which ignores the 'checked' attribute below, shows it off and saves FALSE.
+    'is_contact' => 0,
     'title' => E::ts('Hide Versafix Compuco base template.'),
     'description' => ts('If enabled, Mosaico editor will not display Versafix Compuco base template.'),
     'settings_pages' => ['mosaico' => ['weight' => 153]],
